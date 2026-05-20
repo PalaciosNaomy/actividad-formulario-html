@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formulario de Inscripción</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+form{
+    background-color: white;
+    width: 70%;
+    margin: auto;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+h1{
+    text-align: center;
+    color: #6a5acd;
+    margin-bottom: 20px;
+}
+
+fieldset{
+    border: 1px solid #bdb2ff;
+    margin-bottom: 15px;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+legend{
+    color: #6a5acd;
+    font-weight: bold;
+}
+
+label{
+    font-weight: bold;
+}
+
+input,
+select,
+textarea{
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+input[type="radio"],
+input[type="checkbox"]{
+    width: auto;
+}
+
+button{
+    padding: 10px 15px;
+    border: none;
+    background-color: #bdb2ff;
+    color: black;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #a08df0;
+}
+
+</style>
+</head>
+
+<body>
+
+<form action="#" method="post">
+
+<h1>Formulario de Inscripción</h1>
+
+<fieldset>
+
+<legend>Datos personales</legend>
+
+<label for="nombre">Nombres y apellidos:</label>
+<input type="text" id="nombre" name="nombre" required minlength="3" maxlength="80">
+
+<label for="correo">Correo electrónico:</label>
+<input type="email" id="correo" name="correo" required placeholder="ejemplo@correo.com">
+
+<label for="telefono">Teléfono:</label>
+<input type="tel" id="telefono" name="telefono" placeholder="0999999999" pattern="[0-9]{10}">
+
+<label for="edad">Edad:</label>
+<input type="number" id="edad" name="edad" min="15" max="80" required>
+
+<label for="fecha">Fecha de nacimiento:</label>
+<input type="date" id="fecha" name="fecha">
+
+</fieldset>
+
+<fieldset>
+
+<legend>Datos académicos</legend>
+
+<label for="carrera">Carrera o curso:</label>
+<input type="text" id="carrera" name="carrera" required>
+
+<label for="nivel">Nivel académico:</label>
+
+<select id="nivel" name="nivel" required>
+<option value="">Seleccione una opción</option>
+<option value="bachillerato">Bachillerato</option>
+<option value="tecnologico">Tecnológico</option>
+<option value="universitario">Universitario</option>
+</select>
+
+<label for="institucion">Institución educativa:</label>
+<input type="text" id="institucion" name="institucion">
+
+</fieldset>
+
+<fieldset>
+
+<legend>Preferencias del taller</legend>
+
+<p><b>Modalidad:</b></p>
+
+<input type="radio" id="presencial" name="modalidad" value="presencial" required>
+<label for="presencial">Presencial</label>
+
+<input type="radio" id="virtual" name="modalidad" value="virtual">
+<label for="virtual">Virtual</label>
+
+<input type="radio" id="hibrida" name="modalidad" value="hibrida">
+<label for="hibrida">Híbrida</label>
+
+<br><br>
+
+<p><b>Temas de interés:</b></p>
+
+<input type="checkbox" id="html" name="temas" value="html">
+<label for="html">HTML</label>
+
+<input type="checkbox" id="css" name="temas" value="css">
+<label for="css">CSS</label>
+
+<input type="checkbox" id="js" name="temas" value="javascript">
+<label for="js">JavaScript</label>
+
+<br><br>
+
+<label for="color">Color favorito:</label>
+<input type="color" id="color" name="color">
+
+<label for="motivacion">Nivel de motivación:</label>
+<input type="range" id="motivacion" name="motivacion" min="1" max="10">
+
+</fieldset>
+
+<fieldset>
+
+<legend>Disponibilidad</legend>
+
+<label for="fecha_inicio">Fecha preferida:</label>
+<input type="date" id="fecha_inicio" name="fecha_inicio">
+
+<label for="hora">Hora disponible:</label>
+<input type="time" id="hora" name="hora">
+
+<label for="jornada">Jornada preferida:</label>
+
+<select id="jornada" name="jornada">
+<option value="manana">Mañana</option>
+<option value="tarde">Tarde</option>
+<option value="noche">Noche</option>
+</select>
+
+</fieldset>
+
+<fieldset>
+
+<legend>Información adicional</legend>
+
+<label for="archivo">Subir archivo de ejemplo:</label>
+<input type="file" id="archivo" name="archivo">
+
+<label for="portafolio">Portafolio o perfil:</label>
+<input type="url" id="portafolio" name="portafolio" placeholder="https://ejemplo.com">
+
+<label for="comentarios">Comentarios adicionales:</label>
+
+<textarea id="comentarios" name="comentarios" rows="5"></textarea>
+
+</fieldset>
+
+<button type="submit">Enviar inscripción</button>
+<button type="reset">Limpiar formulario</button>
+
+</form>
+
+</body>
+</html>
